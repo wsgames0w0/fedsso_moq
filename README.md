@@ -68,6 +68,7 @@ fedsso_moq/
 - **局所ステップ $\tau$・Non-IID 度 $\beta$ 耐性 (`ex011`)**: $\tau \in \{1, 10, 20, 30, 40, 50\}$ および $\beta \in \{0.05, 0.2, 1.0, \mathrm{IID}\}$ 全 11 手法 × 10 シード → [ex011.md](./report/ex011.md)
 - **`(Ada)MoQ` が `ex012`・`ex013` で最優秀となる理論・因果メカニズム解析**: 3 点外挿割線による暗黙的 BFGS 曲率ダンピング、`FedSSO-AdaNAQ` を含む全フル行列 5 手法での `ex012`・`ex013` 両面 GroupNorm 除去 3 シードアブレーション、$\mu$ スイープ、および `ex001`/`ex006`/`ex007` との比較考察 → [ex012.md](./report/ex012.md)・[ex013.md](./report/ex013.md)・[report.md](./report/report.md)
 - **記憶領域制限手法における `FedSSO-LBFGS` 優位性と `LNAQ` / `LMoQ` 劣化の因果検証**: 2 ループ Shanno–Phua $\gamma_k$ による過剰ダンピング符号反転、3 シード介入実験（低慣性 $\mu=0.1$ および $\gamma_k$ バイアス補正 $(1+\mu+\mu^2)\gamma_k$ による逆転改善） → [ex014.md](./report/ex014.md)・[ex015.md](./report/ex015.md)・[report.md](./report/report.md)
+- **超大規模 ResNet（`ex014`・`ex015`）の長期反復（$K = 400$）収束検証**: `ex015` では $K=390$ まで過学習なく `FedSSO-LBFGS` が `0.4177`（`FedAvg` `0.2759` 比 +14.18 pt）へ伸長する一方、$R=200$ 周期リセットが $k=200, 400$ で $\gamma_k$ 喪失による V 字スパイクを誘発することを実証 → [ex014.md](./report/ex014.md)・[ex015.md](./report/ex015.md)・[report.md](./report/report.md)
 
 ![全実験統合サマリー](./report/img/report_cross_benchmark_summary.png)
 
